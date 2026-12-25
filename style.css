@@ -1,0 +1,28 @@
+body {
+    background-color: #f3e8ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #70418c;
+    font-size: 40px;
+}
+
+h2 {
+    color: #9b59b6;
+}
+
+p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+    color: #70418c;
+    font-size: 18px;
+}
